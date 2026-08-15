@@ -1,0 +1,285 @@
+{
+  "target_task": "fold clothes",
+  "num_episodes": 500,
+  "n_random_seeds": 50,
+  "n_eligible": 438874,
+  "n_candidate_pool_relevance_gt_0": 67838,
+  "default_weights": {
+    "relevance": 0.5,
+    "coverage": 0.25,
+    "redundancy": 0.25
+  },
+  "strategies": {
+    "GLOBAL_RANDOM": {
+      "avg_relevance_score": {
+        "mean": 0.04323835437493633,
+        "std": 0.006226605113557126
+      },
+      "median_relevance_score": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "relevance_score_p10": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "avg_redundancy_score": {
+        "mean": 0.5127757086713838,
+        "std": 0.011035863365275893
+      },
+      "lab_coverage_count": {
+        "mean": 6.04,
+        "std": 0.7735631842325486
+      },
+      "lab_coverage_pct_of_universe": {
+        "mean": 67.11439999999999,
+        "std": 8.594286976823614
+      },
+      "lab_distribution_entropy": {
+        "mean": 0.3998681430689824,
+        "std": 0.034659066853608644
+      },
+      "lab_max_category_share": {
+        "mean": 0.8101999999999999,
+        "std": 0.015031965939290815
+      },
+      "embodiment_coverage_count": {
+        "mean": 3.58,
+        "std": 0.6352952069707437
+      },
+      "embodiment_coverage_pct_of_universe": {
+        "mean": 71.6,
+        "std": 12.705904139414873
+      },
+      "embodiment_distribution_entropy": {
+        "mean": 0.18962554149944025,
+        "std": 0.033450672897042455
+      },
+      "embodiment_max_category_share": {
+        "mean": 0.9448974497889138,
+        "std": 0.007506359381162117
+      },
+      "lab_embodiment_pair_coverage_count": {
+        "mean": 8.06,
+        "std": 1.1385956261992227
+      },
+      "lab_embodiment_pair_coverage_pct_of_universe": {
+        "mean": 40.3,
+        "std": 5.692978130996113
+      },
+      "metadata_bucket_max_share": {
+        "mean": 0.09276,
+        "std": 0.011599241354502457
+      },
+      "metadata_bucket_distribution_entropy": {
+        "mean": 0.931721776486589,
+        "std": 0.007566456720056188
+      },
+      "n_distinct_metadata_buckets": {
+        "mean": 354.36,
+        "std": 9.903050035216424
+      },
+      "n_episodes": 500,
+      "n_seeds": 50
+    },
+    "RELEVANT_RANDOM": {
+      "avg_relevance_score": {
+        "mean": 0.278267296919193,
+        "std": 0.009731729470910243
+      },
+      "median_relevance_score": {
+        "mean": 0.22997371880804704,
+        "std": 0.006278551863014773
+      },
+      "relevance_score_p10": {
+        "mean": 0.10286012109486949,
+        "std": 0.002713707785442746
+      },
+      "avg_redundancy_score": {
+        "mean": 0.6080002141632018,
+        "std": 0.009014860875685137
+      },
+      "lab_coverage_count": {
+        "mean": 6.06,
+        "std": 0.9035485598461214
+      },
+      "lab_coverage_pct_of_universe": {
+        "mean": 67.3366,
+        "std": 10.038424499890407
+      },
+      "lab_distribution_entropy": {
+        "mean": 0.4117186570198323,
+        "std": 0.0316292754743381
+      },
+      "lab_max_category_share": {
+        "mean": 0.8133599999999999,
+        "std": 0.014296517058360722
+      },
+      "embodiment_coverage_count": {
+        "mean": 2.06,
+        "std": 0.2374868417407584
+      },
+      "embodiment_coverage_pct_of_universe": {
+        "mean": 41.2,
+        "std": 4.749736834815167
+      },
+      "embodiment_distribution_entropy": {
+        "mean": 0.33703299024668815,
+        "std": 0.04674134540091519
+      },
+      "embodiment_max_category_share": {
+        "mean": 0.9354437488631882,
+        "std": 0.009924545023089683
+      },
+      "lab_embodiment_pair_coverage_count": {
+        "mean": 6.88,
+        "std": 0.7110555533852472
+      },
+      "lab_embodiment_pair_coverage_pct_of_universe": {
+        "mean": 34.4,
+        "std": 3.5552777669262356
+      },
+      "metadata_bucket_max_share": {
+        "mean": 0.15112,
+        "std": 0.011427405654828223
+      },
+      "metadata_bucket_distribution_entropy": {
+        "mean": 0.7948194408106852,
+        "std": 0.01238998500759056
+      },
+      "n_distinct_metadata_buckets": {
+        "mean": 178.02,
+        "std": 7.297917511180844
+      },
+      "n_episodes": 500,
+      "n_seeds": 50
+    },
+    "RELEVANCE_TOP_K": {
+      "n_episodes": 500,
+      "avg_relevance_score": 0.9999999999999998,
+      "median_relevance_score": 0.9999999999999998,
+      "relevance_score_p10": 0.9999999999999998,
+      "avg_redundancy_score": 0.6821651896186988,
+      "lab_coverage_count": 2,
+      "lab_coverage_pct_of_universe": 22.22,
+      "lab_distribution_entropy": 0.5118645037875603,
+      "lab_max_category_share": 0.886,
+      "embodiment_coverage_count": 1,
+      "embodiment_coverage_pct_of_universe": 20.0,
+      "embodiment_distribution_entropy": 0.0,
+      "embodiment_max_category_share": 1.0,
+      "lab_embodiment_pair_coverage_count": 2,
+      "lab_embodiment_pair_coverage_pct_of_universe": 10.0,
+      "metadata_bucket_max_share": 0.886,
+      "metadata_bucket_distribution_entropy": 0.5118645037875603,
+      "n_distinct_metadata_buckets": 2
+    },
+    "EGOSELECT": {
+      "n_episodes": 500,
+      "avg_relevance_score": 0.9769349468093849,
+      "median_relevance_score": 0.9999999999999998,
+      "relevance_score_p10": 0.8367940129984437,
+      "avg_redundancy_score": 0.6270549364769901,
+      "lab_coverage_count": 5,
+      "lab_coverage_pct_of_universe": 55.56,
+      "lab_distribution_entropy": 0.5819656372035527,
+      "lab_max_category_share": 0.674,
+      "embodiment_coverage_count": 2,
+      "embodiment_coverage_pct_of_universe": 40.0,
+      "embodiment_distribution_entropy": 0.16334554318340233,
+      "embodiment_max_category_share": 0.976,
+      "lab_embodiment_pair_coverage_count": 6,
+      "lab_embodiment_pair_coverage_pct_of_universe": 30.0,
+      "metadata_bucket_max_share": 0.674,
+      "metadata_bucket_distribution_entropy": 0.5638462576002049,
+      "n_distinct_metadata_buckets": 6
+    }
+  },
+  "derived": {
+    "relevance_retention_egoselect_vs_topk": 0.9769349468093851,
+    "redundancy_reduction_egoselect_vs_topk": 0.0807872550232488,
+    "top_bucket_share_reduction_egoselect_vs_topk": 0.23927765237020315
+  },
+  "question_1_task_aware_filtering_vs_global_random": {
+    "relevant_random_avg_relevance_ratio_vs_global": 6.43565882517708,
+    "topk_avg_relevance_ratio_vs_global": 23.127614694320158,
+    "egoselect_avg_relevance_ratio_vs_global": 22.594175031223617
+  },
+  "question_2_egoselect_value_beyond_relevance_only": {
+    "redundancy_reduction_vs_relevant_random": -0.03133999276630761,
+    "top_bucket_share_reduction_vs_relevant_random": -3.46003176283748,
+    "pair_coverage_ratio_vs_relevant_random": 0.872093023255814,
+    "pair_coverage_ratio_vs_topk": 3.0,
+    "relevance_retention_vs_topk": 0.9769349468093851
+  },
+  "weight_sensitivity_sweep": [
+    {
+      "profile": "A",
+      "relevance_weight": 0.7,
+      "coverage_weight": 0.15,
+      "redundancy_weight": 0.15,
+      "avg_relevance_score": 0.9978499093652716,
+      "avg_redundancy_score": 0.6735776892425093,
+      "metadata_bucket_max_share": 0.814,
+      "lab_embodiment_pair_coverage_count": 6,
+      "lab_distribution_entropy": 0.3190358701292841,
+      "embodiment_distribution_entropy": 0.020814071335501033,
+      "relevance_retention_vs_topk": 0.9978499093652718,
+      "redundancy_reduction_vs_topk": 0.012588593652791857
+    },
+    {
+      "profile": "B",
+      "relevance_weight": 0.5,
+      "coverage_weight": 0.25,
+      "redundancy_weight": 0.25,
+      "avg_relevance_score": 0.9769349468093849,
+      "avg_redundancy_score": 0.6270549364769901,
+      "metadata_bucket_max_share": 0.674,
+      "lab_embodiment_pair_coverage_count": 6,
+      "lab_distribution_entropy": 0.5819656372035527,
+      "embodiment_distribution_entropy": 0.16334554318340233,
+      "relevance_retention_vs_topk": 0.9769349468093851,
+      "redundancy_reduction_vs_topk": 0.0807872550232488
+    },
+    {
+      "profile": "C",
+      "relevance_weight": 0.4,
+      "coverage_weight": 0.2,
+      "redundancy_weight": 0.4,
+      "avg_relevance_score": 0.9188967537526723,
+      "avg_redundancy_score": 0.5479986022966071,
+      "metadata_bucket_max_share": 0.448,
+      "lab_embodiment_pair_coverage_count": 7,
+      "lab_distribution_entropy": 0.8039184594134544,
+      "embodiment_distribution_entropy": 0.16334554318340233,
+      "relevance_retention_vs_topk": 0.9188967537526725,
+      "redundancy_reduction_vs_topk": 0.19667756338766718
+    },
+    {
+      "profile": "D",
+      "relevance_weight": 0.35,
+      "coverage_weight": 0.15,
+      "redundancy_weight": 0.5,
+      "avg_relevance_score": 0.6107809923765267,
+      "avg_redundancy_score": 0.2911146906323818,
+      "metadata_bucket_max_share": 0.178,
+      "lab_embodiment_pair_coverage_count": 8,
+      "lab_distribution_entropy": 0.716245062136344,
+      "embodiment_distribution_entropy": 0.11614751105645563,
+      "relevance_retention_vs_topk": 0.6107809923765268,
+      "redundancy_reduction_vs_topk": 0.5732489797740888
+    }
+  ],
+  "recommendation": {
+    "profile": "C",
+    "weights": {
+      "relevance": 0.4,
+      "coverage": 0.2,
+      "redundancy": 0.4
+    },
+    "rule": "Among profiles retaining >= 80% of TOP_K relevance, chose the one with the largest redundancy_reduction_vs_topk.",
+    "relevance_retention_vs_topk": 0.9188967537526725,
+    "redundancy_reduction_vs_topk": 0.19667756338766718
+  },
+  "runtime_seconds": 34.00935101509094
+}

@@ -1,0 +1,23 @@
+# EgoSelect's own dependencies -- deliberately minimal. This does NOT include
+# EgoVerse's own (much larger) training/robotics stack (torch, mujoco,
+# projectaria-tools, ...). EgoVerse itself is a separate prerequisite -- see
+# README.md "Setup" for why and how.
+
+# Core data/scoring/selection
+pandas
+numpy
+scikit-learn
+pyarrow
+
+# Demo UI
+streamlit
+
+# Required to import egomimic.utils.aws.{aws_sql,aws_data_utils} (EgoSelect's
+# only touchpoint with EgoVerse's codebase). Installing EgoVerse itself
+# (see README) will already provide these; listed here too so EgoSelect's
+# own requirements.txt is self-sufficient if you use EGOVERSE_REPO_PATH
+# instead of a full EgoVerse install.
+boto3
+sqlalchemy
+psycopg[binary]
+cloudpathlib

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Secrets / credentials -- never commit any of these
+.env
+.env.*
+*.pem
+*.key
+.aws/
+.egoverse_env
+secrets.*
+credentials.*
+.streamlit/secrets.toml
+
+# Caches
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch outputs from re-running the pipeline (results/ in this repo
+# holds the curated, submission-intended snapshot -- NOT this directory)
+outputs/
+
+# EgoVerse episode data -- never copy Zarr/video into this repo
+*.zarr/
+data/
+*.mp4
+*.mov
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+  "total_episodes": 446957,
+  "active_episodes": 439053,
+  "deleted_episodes": 7904,
+  "task_count_active": 27997,
+  "lab_count_active": 9,
+  "embodiment_count_active": 6,
+  "scene_count_active": 402,
+  "key_fill_rates_active": {
+    "task": 100.0,
+    "lab": 100.0,
+    "embodiment": 100.0,
+    "scene": 13.37,
+    "objects": 10.84,
+    "task_description": 98.39,
+    "rig_name": 18.89,
+    "num_frames": 100.0
+  }
+}
